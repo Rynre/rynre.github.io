@@ -1,7 +1,7 @@
 ---
 title: "Projects"
 layout: page
-permalink: /research/
+permalink: /projects/
 ---
 
 # Projects
