@@ -15,100 +15,202 @@ My goal is to apply what I learn to practical problems, strengthen my programmin
 ## Current Projects
 
 <div class="project-container">
-<div class="project-card" tabindex="0">
+
+<div class="project-card" tabindex="0" aria-label="Cedarline Decks project. Hover or focus to expand details.">
+
 <div class="project-image">
 <img src="{{ '/images/cedar.png' | relative_url }}" alt="Cedarline Decks Logo">
 </div>
+
 <div class="project-overlay">
+
 <h3>Cedarline Decks</h3>
-<p>
-A deck-building quotation website developed using JavaScript and CSS, with planned PostgreSQL database integration through Neon.
+
+<div class="project-divider"></div>
+
+<p class="project-subtitle">
+Deck-Building Quotation Website
 </p>
+
 <p>
-The system is designed to collect client information, manage quote requests, and track customer and quotation records.
+A web-based quotation platform developed using JavaScript
+and CSS, designed to simplify the process of requesting
+deck-building estimates.
 </p>
+
+<p>
+The system is designed to collect client information,
+manage quotation requests, and track customer records
+and the total number of submitted quotes.
+</p>
+
+<p>
+Future development includes PostgreSQL database
+integration through Neon for data storage and management.
+</p>
+
 <div class="project-tags">
 <span>JavaScript</span>
 <span>CSS</span>
 <span>PostgreSQL (Planned)</span>
 <span>Neon (Planned)</span>
 </div>
+
 </div>
+
 </div>
+
 </div>
+
 
 <style>
 
-/* Project Container */
+/* ================================= */
+/* PROJECT CONTAINER */
+/* ================================= */
 
 .project-container {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
-  margin-top: 25px;
-  margin-bottom: 40px;
+  align-items: flex-start;
+  gap: 25px;
+  margin-top: 30px;
+  margin-bottom: 50px;
+  width: 100%;
 }
 
-/* Project Card */
+
+/* ================================= */
+/* PROJECT CARD */
+/* ================================= */
 
 .project-card {
   position: relative;
+
   width: 320px;
+  max-width: 100%;
   height: 220px;
-  border-radius: 12px;
+
+  border-radius: 16px;
   overflow: hidden;
+
   cursor: pointer;
+
   background: #211c18;
+
   border: 1px solid #444;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  box-sizing: border-box;
+
+  transition:
+    width 0.45s ease,
+    height 0.45s ease,
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+
+  z-index: 1;
 }
 
-/* Hover Animation */
+
+/* ================================= */
+/* EXPAND CARD ON HOVER */
+/* ================================= */
 
 .project-card:hover,
-.project-card:focus-visible {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+.project-card:focus {
+  width: min(540px, 100%);
+  height: 390px;
+
+  border-color: #e8ad41;
+
+  box-shadow:
+    0 15px 40px rgba(0,0,0,0.45),
+    0 0 18px rgba(232,173,65,0.18);
+
+  z-index: 10;
 }
 
-/* Project Image */
+.project-card:focus-visible {
+  outline: 2px solid #e8ad41;
+  outline-offset: 3px;
+}
+
+
+/* ================================= */
+/* PROJECT IMAGE */
+/* ================================= */
 
 .project-image {
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  inset: 0;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
+  background: #211c18;
+
+  transition:
+    opacity 0.35s ease,
+    transform 0.45s ease;
 }
 
 .project-image img {
   width: 100%;
   height: 100%;
+
   object-fit: contain;
+
+  transition: transform 0.45s ease;
 }
 
-/* Description Overlay */
+
+/* IMAGE ANIMATION */
+
+.project-card:hover .project-image,
+.project-card:focus .project-image {
+  opacity: 0;
+  transform: scale(1.08);
+}
+
+
+/* ================================= */
+/* PROJECT DESCRIPTION OVERLAY */
+/* ================================= */
 
 .project-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(20, 20, 20, 0.96);
+
+  background:
+    linear-gradient(
+      145deg,
+      #211c18 0%,
+      #181512 100%
+    );
+
   color: white;
 
   display: flex;
   flex-direction: column;
   justify-content: center;
 
-  padding: 18px;
+  padding: 30px;
+
   box-sizing: border-box;
 
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
+
   overflow-y: auto;
+
+  transition:
+    opacity 0.35s ease,
+    visibility 0.35s ease;
 }
 
-/* Show Description on Hover */
+
+/* SHOW OVERLAY ON HOVER */
 
 .project-card:hover .project-overlay,
 .project-card:focus .project-overlay {
@@ -116,50 +218,173 @@ The system is designed to collect client information, manage quote requests, and
   visibility: visible;
 }
 
-/* Project Title */
+
+/* ================================= */
+/* PROJECT TITLE */
+/* ================================= */
 
 .project-overlay h3 {
   color: #e8ad41;
-  font-size: 19px;
-  margin: 0 0 10px 0;
+
+  font-size: 25px;
+  font-weight: 700;
+
+  margin: 0 0 8px 0;
+
+  line-height: 1.3;
 }
 
-/* Project Description */
+
+/* ================================= */
+/* GOLD DIVIDER */
+/* ================================= */
+
+.project-divider {
+  width: 55px;
+  height: 3px;
+
+  background: #e8ad41;
+
+  border-radius: 3px;
+
+  margin-bottom: 15px;
+
+  flex-shrink: 0;
+}
+
+
+/* ================================= */
+/* PROJECT SUBTITLE */
+/* ================================= */
+
+.project-overlay .project-subtitle {
+  color: #e8ad41;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  margin-bottom: 14px;
+}
+
+
+/* ================================= */
+/* PROJECT DESCRIPTION */
+/* ================================= */
 
 .project-overlay p {
-  font-size: 12px;
-  line-height: 1.4;
-  margin: 0 0 8px 0;
+  font-size: 14px;
+
+  line-height: 1.6;
+
   color: #ddd;
+
+  margin: 0 0 14px 0;
 }
 
-/* Technology Tags */
+
+/* ================================= */
+/* TECHNOLOGY TAGS */
+/* ================================= */
 
 .project-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
-  margin-top: 5px;
+
+  gap: 8px;
+
+  margin-top: 8px;
 }
 
 .project-tags span {
-  background: #3a3020;
+  background: rgba(232,173,65,0.12);
+
   color: #e8ad41;
-  padding: 3px 7px;
-  border-radius: 5px;
-  font-size: 10px;
+
+  border: 1px solid rgba(232,173,65,0.35);
+
+  padding: 6px 10px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
 }
 
-/* Mobile Compatibility */
+
+/* TECHNOLOGY TAG HOVER */
+
+.project-tags span:hover {
+  background: rgba(232,173,65,0.25);
+
+  transform: translateY(-2px);
+}
+
+
+/* ================================= */
+/* MOBILE COMPATIBILITY */
+/* ================================= */
 
 @media (max-width: 600px) {
+
+  .project-container {
+    justify-content: center;
+  }
+
   .project-card {
     width: 100%;
     max-width: 320px;
+    height: 220px;
   }
+
+  .project-card:hover,
+  .project-card:focus {
+    width: 100%;
+    max-width: 540px;
+    height: 460px;
+  }
+
+  .project-overlay {
+    padding: 20px;
+  }
+
+  .project-overlay h3 {
+    font-size: 22px;
+  }
+
+  .project-overlay p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .project-tags span {
+    font-size: 11px;
+  }
+
+}
+
+
+/* ================================= */
+/* REDUCED MOTION ACCESSIBILITY */
+/* ================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .project-card,
+  .project-image,
+  .project-image img,
+  .project-overlay,
+  .project-tags span {
+    transition: none;
+  }
+
 }
 
 </style>
+
 
 ## Areas of Interest
 
