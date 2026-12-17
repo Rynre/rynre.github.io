@@ -20,7 +20,7 @@ My goal is to apply what I learn to practical problems, strengthen my programmin
 
     <!-- Project Image -->
     <div class="project-image">
-      <img src="{{ '/images/Cedar.jpeg' | relative_url }}" alt="Cedarline Decks Logo">
+      <img src="{{ '/images/cedar.png' | relative_url }}" alt="Cedarline Decks Logo">
     </div>
 
     <!-- Project Description (Appears on Hover) -->
