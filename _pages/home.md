@@ -15,7 +15,7 @@ permalink: /
 <a href="{{ '/research' | relative_url }}" class="chip">Artificial Intelligence</a>
 </div>
 
-Welcome to my personal academic website!
+**Welcome to my personal academic website!**
 
 I'm Ryan Rai, an undergraduate student at Saint Cloud State University, majoring in Computer Science with a minor in Data Analytics.
 
@@ -27,47 +27,29 @@ This website documents my academic journey, projects, research interests, and pr
 
 ## About Me
 
-I am an international student at Saint Cloud State University, majoring in Computer Science with a minor in Data Analytics.
+I'm Ryan Rai, a Computer Science student at Saint Cloud State University, with a minor in Data Analytics.
 
-I was born in Hong Kong and am ethnically Nepalese. Growing up in different environments and adapting to new ones has taught me to appreciate different cultures, traditions, and ways of life. Each transition has brought its own challenges and experiences, but it has also helped me become more adaptable and open-minded.
+Born in Hong Kong and ethnically Nepalese, I've spent much of my life adapting to new environments, meeting new people, and discovering different cultures.
 
-I enjoy discovering new cultures, meeting people, and, of course, trying different foods. You might even find me participating in various campus activities, sometimes just for the free food!
+I enjoy exploring new experiences, trying different foods, and occasionally showing up at events for the free food!
 
-Life has always had a way of surprising me with unexpected adventures, and over time, I've learned that sometimes the best approach is simply to go with the flow and appreciate the moment while it lasts.
+There's a little more to my story, so feel free to [get to know me better]({{ '/about/' | relative_url }}).
 
-Perhaps I've watched one too many Bruce Lee movies, but his philosophy of being like water has always resonated with me. To me, it represents the importance of staying flexible, adapting to change, and finding a way forward, regardless of the circumstances.
+## Academic Interests & Goals
 
-## Research Interests
+I am interested in exploring how Computer Science and Data Analytics can improve efficiency, optimize systems, and solve real-world problems.
 
-My primary academic interest lies in exploring how Computer Science
-can be applied to improve efficiency, optimize existing systems,
-and solve complex real-world problems across various disciplines.
+My interests extend beyond traditional computing, particularly into medicine, finance, physics, and chemistry, where computational technologies have the potential to accelerate innovation and scientific discovery.
 
-I am particularly interested in the intersection of computing,
-data analytics, and fields such as medicine, finance, physics,
-and chemistry. I believe that advancements in computational
-methods, artificial intelligence, and data-driven technologies
-have the potential to transform how we approach challenges
-in these areas.
+My long-term goal is to develop interdisciplinary solutions that improve existing systems and make a meaningful impact on society.
 
-My goal is to explore how technology can make processes more
-efficient, improve decision-making, accelerate scientific
-discovery, and contribute to meaningful advancements that
-benefit society.
+## Projects
 
-As I continue my academic journey, I hope to develop the
-knowledge and technical skills necessary to contribute to
-interdisciplinary research and innovative solutions.
+This section highlights my personal, academic, and technical projects as I continue developing my skills in Computer Science and Data Analytics.
 
-## Academic Projects
+My projects reflect my interests in programming, problem-solving, and exploring practical applications of technology.
 
-This section will highlight projects I complete
-throughout my academic journey.
-
-Projects may include personal projects, coursework, independent studies,
-collaborative work, and other academic activities.
-
-More information will be added as my projects develop.
+[Explore My Projects]({{ '/projects/' | relative_url }})
 
 ## Contact
 
