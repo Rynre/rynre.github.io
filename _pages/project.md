@@ -15,44 +15,27 @@ My goal is to apply what I learn to practical problems, strengthen my programmin
 ## Current Projects
 
 <div class="project-container">
-
-  <div class="project-card" tabindex="0">
-
-    <!-- Project Image -->
-    <div class="project-image">
-      <img src="{{ '/images/cedar.png' | relative_url }}" alt="Cedarline Decks Logo">
-    </div>
-
-    <!-- Project Description (Appears on Hover) -->
-    <div class="project-overlay">
-
-    <h3>Cedarline Decks</h3>
-
-<p>
-  A deck-building quotation website developed using
-  JavaScript and CSS, with planned PostgreSQL database
-  integration through Neon.
-</p>
-
-<p>
-  The system is designed to collect client information,
-  manage quote requests, and track customer and
-  quotation records.
-</p>
-
-      <div class="project-tags">
-        <span>JavaScript</span>
-        <span>CSS</span>
-        <span>PostgreSQL</span>
-        <span>Neon</span>
-      </div>
-
-    </div>
-
-  </div>
-
+<div class="project-card" tabindex="0">
+<div class="project-image">
+<img src="{{ '/images/cedar.png' | relative_url }}" alt="Cedarline Decks Logo">
 </div>
-
+<div class="project-overlay">
+<h3>Cedarline Decks</h3>
+<p>
+A deck-building quotation website developed using JavaScript and CSS, with planned PostgreSQL database integration through Neon.
+</p>
+<p>
+The system is designed to collect client information, manage quote requests, and track customer and quotation records.
+</p>
+<div class="project-tags">
+<span>JavaScript</span>
+<span>CSS</span>
+<span>PostgreSQL (Planned)</span>
+<span>Neon (Planned)</span>
+</div>
+</div>
+</div>
+</div>
 
 <style>
 
@@ -177,7 +160,6 @@ My goal is to apply what I learn to practical problems, strengthen my programmin
 }
 
 </style>
-
 
 ## Areas of Interest
 
