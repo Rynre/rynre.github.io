@@ -8,41 +8,71 @@ permalink: /
 <p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Electrodynamics</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Path Integrals</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Superfluidity</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Parton Model</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Computing</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Nanotechnology</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Computer Science</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Data Analytics</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Software Development</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Machine Learning</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Artificial Intelligence</a>
 </div>
 
-Theoretical physics is a branch of physics that focuses on the development of mathematical models and theories to understand and explain natural phenomena.
-It plays a crucial role in our understanding of the fundamental laws of the universe and the fundamental particles that make up all matter.
-Research in theoretical physics helps us to make predictions about how the universe works and to test these predictions through experiments.
+Welcome to my personal academic website!
 
-<div class="callout callout-success" markdown="0">
-<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
-<p>Awarded the Nobel Prize jointly with Julian Schwinger and Shin'ichiro Tomonaga for fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles.</p>
-</div>
+I'm Ryan Rai, an undergraduate student at Saint Cloud State University, majoring in Computer Science with a minor in Data Analytics.
 
-<div class="banner-frame" markdown="0">
-<img src="{{ '/images/banner.webp' | relative_url }}" alt="Feynman diagrams" width="1400" height="449" loading="lazy">
-<div class="banner-caption">Examples of Feynman diagrams. Feynman R., <em>The theory of positrons. Phys. Rev.</em> (1949)</div>
-</div>
+I'm interested in exploring how computing, data analysis, and emerging technologies can solve real-world problems and improve efficiency across different industries and scientific disciplines.
 
-{% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
-{% if selected contains "pub-entry" %}
-## Selected publications
+Through my academic journey, I aim to develop the technical knowledge and practical experience necessary to contribute to innovative, interdisciplinary solutions.
 
-<div class="section-card selected-pubs" markdown="0">
-{{ selected }}
-<p style="margin: var(--space-4) 0 0;"><a href="{{ '/publications' | relative_url }}">All publications &rarr;</a></p>
-</div>
-{% endif %}
+This website documents my academic journey, projects, research interests, and professional development.
 
-## About me
+## About Me
 
-I am a physicist working in the field of quantum mechanics and quantum electrodynamics.
-I received my undergraduate degree in physics from the Massachusetts Institute of Technology (MIT) in 1939 and went on to earn my PhD from Princeton University in 1942.
-After completing my doctoral studies, I worked on the Manhattan Project, where I helped develop the first atomic bombs.
-After the war, I returned to academia, holding teaching and research positions at Cornell and now at the California Institute of Technology.
+I am an international student at Saint Cloud State University, majoring in Computer Science with a minor in Data Analytics.
+
+I was born in Hong Kong and am ethnically Nepalese. Growing up in different environments and adapting to new ones has taught me to appreciate different cultures, traditions, and ways of life. Each transition has brought its own challenges and experiences, but it has also helped me become more adaptable and open-minded.
+
+I enjoy discovering new cultures, meeting people, and, of course, trying different foods. You might even find me participating in various campus activities, sometimes just for the free food!
+
+Life has always had a way of surprising me with unexpected adventures, and over time, I've learned that sometimes the best approach is simply to go with the flow and appreciate the moment while it lasts.
+
+Perhaps I've watched one too many Bruce Lee movies, but his philosophy of being like water has always resonated with me. To me, it represents the importance of staying flexible, adapting to change, and finding a way forward, regardless of the circumstances.
+
+## Research Interests
+
+My primary academic interest lies in exploring how Computer Science
+can be applied to improve efficiency, optimize existing systems,
+and solve complex real-world problems across various disciplines.
+
+I am particularly interested in the intersection of computing,
+data analytics, and fields such as medicine, finance, physics,
+and chemistry. I believe that advancements in computational
+methods, artificial intelligence, and data-driven technologies
+have the potential to transform how we approach challenges
+in these areas.
+
+My goal is to explore how technology can make processes more
+efficient, improve decision-making, accelerate scientific
+discovery, and contribute to meaningful advancements that
+benefit society.
+
+As I continue my academic journey, I hope to develop the
+knowledge and technical skills necessary to contribute to
+interdisciplinary research and innovative solutions.
+
+## Academic Projects
+
+This section will highlight projects I complete
+throughout my academic journey.
+
+Projects may include personal projects, coursework, independent studies,
+collaborative work, and other academic activities.
+
+More information will be added as my projects develop.
+
+## Contact
+
+I welcome opportunities to connect with fellow students,
+researchers, and others who share similar academic interests.
+
+You can contact me at
+[{{ site.email }}](mailto:{{ site.email }}).
