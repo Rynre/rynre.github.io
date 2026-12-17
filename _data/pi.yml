@@ -3,9 +3,11 @@
 # Delete this file if you only need the basics.
 
 # EXAMPLE -- replace or delete
+# Education and academic background for the About page.
+
 - education:
-    - "(1942) Ph.D. Physics, Princeton University"
-    - "(1939) B.S. Physics, Massachusetts Institute of Technology"
+    - "B.S. in Computer Science (In Progress), Saint Cloud State University"
+    - "Minor in Data Analytics, Saint Cloud State University"
   educationshort:
-    - "(1942) Ph.D. Physics, Princeton"
-    - "(1939) B.S. Physics, MIT"
+    - "B.S. Computer Science (In Progress), SCSU"
+    - "Minor in Data Analytics, SCSU"
