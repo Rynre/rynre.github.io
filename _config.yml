@@ -45,7 +45,7 @@ analytics:
 # navbar text without changing the URL.
 nav_pages:
   - name: about
-  - name: research
+  - name: projects
   # - name: talks
    
 
