@@ -18,29 +18,27 @@ My goal is to apply what I learn to practical problems, strengthen my programmin
 
   <div class="project-card" tabindex="0">
 
+    <!-- Project Image -->
     <div class="project-image">
       <img src="{{ '/images/Cedar.jpeg' | relative_url }}" alt="Cedarline Decks Logo">
     </div>
 
+    <!-- Project Description (Appears on Hover) -->
     <div class="project-overlay">
 
-      <h3>Cedarline Decks</h3>
+    <h3>Cedarline Decks</h3>
 
-      <p>
-        A web-based deck-building request and quotation system designed
-        to help clients request estimates for their projects.
-      </p>
+<p>
+  A deck-building quotation website developed using
+  JavaScript and CSS, with planned PostgreSQL database
+  integration through Neon.
+</p>
 
-      <p>
-        Built using JavaScript and CSS, with PostgreSQL
-        through Neon for database management.
-      </p>
-
-      <p>
-        Designed to collect and store client information,
-        manage quote requests, and track the total number
-        of clients and quotations.
-      </p>
+<p>
+  The system is designed to collect client information,
+  manage quote requests, and track customer and
+  quotation records.
+</p>
 
       <div class="project-tags">
         <span>JavaScript</span>
