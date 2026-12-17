@@ -8,11 +8,11 @@ permalink: /
 <p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research' | relative_url }}" class="chip">Computer Science</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Data Analytics</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Software Development</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Machine Learning</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Artificial Intelligence</a>
+<a href="{{ '/projects/' | relative_url }}" class="chip">Computer Science</a>
+<a href="{{ '/projects/' | relative_url }}" class="chip">Data Analytics</a>
+<a href="{{ '/projects/' | relative_url }}" class="chip">Software Development</a>
+<a href="{{ '/projects/' | relative_url }}" class="chip">Machine Learning</a>
+<a href="{{ '/projects/' | relative_url }}" class="chip">Artificial Intelligence</a>
 </div>
 
 **Welcome to my personal academic website!**
