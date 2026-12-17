@@ -23,44 +23,11 @@ permalink: /about/
 {{ site.title }}, {{ site.institution }}
 </p>
 
-<div class="pi-links">
-
-{% if site.email %}
-<a href="mailto:{{ site.email }}"
-   class="icon-link"
-   title="Email"
-   aria-label="Email">
-{% include icon.html name="envelope" %}
-</a>
-{% endif %}
-
-{% if site.links.cv and site.links.cv != "" %}
-<a href="{{ site.links.cv | prepend: '/' | relative_url }}"
-   class="icon-link"
-   title="CV"
-   aria-label="CV">
-{% include icon.html name="cv" %}
-</a>
-{% endif %}
-
-{% if site.links.google_scholar and site.links.google_scholar != "" %}
-<a href="{{ site.links.google_scholar }}"
-   class="icon-link"
-   title="Google Scholar"
-   aria-label="Google Scholar">
-{% include icon.html name="google-scholar" %}
-</a>
-{% endif %}
-
-{% if site.links.github and site.links.github != "" %}
-<a href="{{ site.links.github }}"
-   class="icon-link"
-   title="GitHub"
-   aria-label="GitHub">
-{% include icon.html name="github" %}
-</a>
-{% endif %}
-
+<div class="pi-links" markdown="0">
+{% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
+{% if site.links.cv and site.links.cv != "" %}<a href="{{ site.links.cv | prepend: '/' | relative_url }}" class="icon-link" title="CV" aria-label="CV">{% include icon.html name="cv" %}</a>{% endif %}
+{% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" class="icon-link" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>{% endif %}
+{% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" class="icon-link" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
 </div>
 
 {% if site.data.pi[0].education %}
